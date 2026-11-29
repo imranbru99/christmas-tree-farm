@@ -249,5 +249,7 @@ Staff: field and baling records."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
